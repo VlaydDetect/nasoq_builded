@@ -1,0 +1,8 @@
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/lib/openblas.lib
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/include/openblas/openblas_config.h
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/include/openblas/cblas.h
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/lib/pkgconfig/openblas.pc
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/share/cmake/OpenBLAS/OpenBLASConfig.cmake
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/share/cmake/OpenBLAS/OpenBLASConfigVersion.cmake
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/share/cmake/OpenBLAS/OpenBLASTargets.cmake
+D:/Programming/C++/nasoq/build/_deps/openblas-build/inst/RelWithDebInfo/share/cmake/OpenBLAS/OpenBLASTargets-relwithdebinfo.cmake

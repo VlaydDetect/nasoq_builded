@@ -1,0 +1,1093 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dnrm2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\drotm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\drotmg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\drot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dasum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\daxpy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dswap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dscal.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\ddot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\drotg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\daxpby.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dgemv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dger.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtrsv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtrmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsymv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsyr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsyr2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dgbmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsbmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dspmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dspr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dspr2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtbsv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtbmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtpsv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtpmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dgemm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsymm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtrsm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsyrk.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsyr2k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\domatcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dimatcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dgeadd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\xerbla.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\sdsdot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dsdot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dtrmm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dmax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\damax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\damin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\dmin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\idmax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\idamax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\idamin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\idmin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dnrm2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_drotm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_drotmg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_drot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dasum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsum.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_daxpy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dswap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dscal.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_ddot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_drotg.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_daxpby.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dgemv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dger.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtrsv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtrmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsymv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsyr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsyr2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dgbmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsbmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dspmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dspr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dspr2.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtbsv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtbmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtpsv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtpmv.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dgemm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsymm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtrsm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsyrk.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsyr2k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_domatcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dimatcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dgeadd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_xerbla.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_sdsdot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dsdot.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dtrmm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dmax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_damax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_damin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_dmin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_idmax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_idamax.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_idamin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\interface.dir\$(Configuration)\cblas_idmin.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dsbmv_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dspmv_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dspr_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dspr2_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dsyr_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dsyr2_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dsbmv_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dspmv_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dspr_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dspr2_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dsyr_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dsyr2_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dgbmv_n.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dgbmv_t.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_NUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_NUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_TLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_TLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_NUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_NUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_TLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_TLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_NUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_NUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_TLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_TLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_NUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_NUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_TLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_TLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_NUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_NUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_TLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_TLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_NUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_NUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_TLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_TLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_NLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_NLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_TUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrmv_TUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_NLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_NLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_TUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbmv_TUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_NLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_NLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_TUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtbsv_TUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_NLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_NLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_TUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpmv_TUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_NLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_NLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_TUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtpsv_TUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_NLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_NLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_TUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\$(Configuration)\dtrsv_TUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dgemm_nn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dgemm_nt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dgemm_tn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dgemm_tt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LNLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LNUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LNLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LNUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LTLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LTUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LTLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_LTUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RNLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RNUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RNLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RNUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RTLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RTUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RTLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrmm_RTUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LNLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LNUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LNLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LNUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LTLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LTUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LTLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_LTUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RNLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RNUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RNLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RNUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RTLN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RTUN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RTLU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dtrsm_RTUU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsymm_LU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsymm_RU.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsymm_LL.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsymm_RL.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyrk_UN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyrk_LN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyrk_UT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyrk_LT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyr2k_UN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyr2k_LN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyr2k_UT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyr2k_LT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyrk_kernel_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyrk_kernel_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyr2k_kernel_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\$(Configuration)\dsyr2k_kernel_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\c_abs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\z_abs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_get_config.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_get_parallel.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\memory.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\xerbla.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_set_num_threads.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_error_handle.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_env.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_get_num_procs.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\openblas_get_num_threads.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\$(Configuration)\parameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\lsame.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\scabs1.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dcabs1.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\damax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\damin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dmax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dmin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\idamax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\idamin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\idmax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\idmin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dasum_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\daxpy_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dcopy_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dnrm2_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\drot_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dscal_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dswap_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\daxpby_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsum_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\ddot_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsdot_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sdsdot_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\samax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\samin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sasum_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\smax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\smin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\ismin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\ismax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\isamax_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\isamin_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sscal_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\scopy_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sswap_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\saxpy_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\snrm2_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sdot_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\srot_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsymv_U.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsymv_L.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dger_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemv_n.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemv_t.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sgemm_direct.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sgemm_direct_performant.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sgemm_kernel.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_kernel.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sgemm_oncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sgemm_otcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\sgemm_beta.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_oncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_otcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_beta.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_kernel_RN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_kernel_LN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_kernel_RT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_kernel_LT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsymm_outcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsymm_iutcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsymm_oltcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dsymm_iltcopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_iunucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_iunncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_ounucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_ounncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_ilnucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_ilnncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_olnucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_olnncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_iutucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_iutncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_outucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_outncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_iltucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_iltncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_oltucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrmm_oltncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_iunucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_iunncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_ounucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_ounncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_ilnucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_ilnncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_olnucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_olnncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_iutucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_iutncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_outucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_outncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_iltucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_iltncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_oltucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_oltncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_kernel_LN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_kernel_LT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_kernel_RN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dtrsm_kernel_RT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_matrix_permit.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_nn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_nt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_tn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_tt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_b0_nn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_b0_nt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_b0_tn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgemm_small_kernel_b0_tt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\domatcopy_k_cn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\domatcopy_k_rn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\domatcopy_k_ct.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\domatcopy_k_rt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dimatcopy_k_cn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dimatcopy_k_rn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dimatcopy_k_ct.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dimatcopy_k_rt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\dgeadd_k.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_kernel_LN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_kernel_LT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_kernel_RN.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_kernel_RT.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_iunucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_iunncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_ounucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_ounncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_ilnucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_ilnncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_olnucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_olnncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_iutucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_iutncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_outucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_outncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_iltucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_iltncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_oltucopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\kernel.dir\$(Configuration)\strsm_oltncopy.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{C47E4CA5-D524-31CB-899D-524BF4D9F599}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

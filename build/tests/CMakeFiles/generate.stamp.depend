@@ -1,0 +1,11 @@
+# CMake generation dependency list for this directory.
+D:/Programming/C++/nasoq/cmake/third_party/catch2.cmake
+D:/Programming/C++/nasoq/cmake/third_party/nlohmann_json.cmake
+D:/Programming/C++/nasoq/tests/CMakeLists.txt
+D:/Programs/CMake/share/cmake-3.30/Modules/ExternalProject/shared_internal_commands.cmake
+D:/Programs/CMake/share/cmake-3.30/Modules/FetchContent.cmake
+D:/Programs/CMake/share/cmake-3.30/Modules/FetchContent/CMakeLists.cmake.in
+D:/Programs/CMake/share/cmake-3.30/Modules/FindGit.cmake
+D:/Programs/CMake/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake
+D:/Programs/CMake/share/cmake-3.30/Modules/FindPackageMessage.cmake
+D:/Programs/CMake/share/cmake-3.30/Modules/GNUInstallDirs.cmake

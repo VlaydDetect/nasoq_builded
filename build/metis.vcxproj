@@ -1,0 +1,396 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{431A1FF2-2D63-39F1-ADD1-CE43FEFAE783}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>metis</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Programming\C++\nasoq\lib\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">metis.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">metis</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Programming\C++\nasoq\lib\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">metis.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">metis</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Programming\C++\nasoq\lib\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">metis.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">metis</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Programming\C++\nasoq\lib\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">metis.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">metis</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Programming/C++/nasoq/build/_deps/metis-src/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Programming/C++/nasoq/build/_deps/metis-src/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Programming/C++/nasoq/build/_deps/metis-src/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/Programming/C++/nasoq/build/_deps/metis-src/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;USE_GKREGEX;__thread=__declspec(thread);CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib;D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis;D:\Programming\C++\nasoq\build\_deps\metis-src\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Programming/C++/nasoq/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq -BD:/Programming/C++/nasoq/build --check-stamp-file D:/Programming/C++/nasoq/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCXXCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeRCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeSystem.cmake;D:\Programming\C++\nasoq\cmake\FindMETIS.cmake;D:\Programming\C++\nasoq\cmake\third_party\clapack.cmake;D:\Programming\C++\nasoq\cmake\third_party\eigen.cmake;D:\Programming\C++\nasoq\cmake\third_party\metis.cmake;D:\Programming\C++\nasoq\cmake\third_party\openblas.cmake;D:\Programming\C++\nasoq\cmake\third_party\sanitizers.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompilerABI.c;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompilerABI.cpp;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCommonLanguageInclude.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCompilerIdDetection.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerABI.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerSupport.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeFindBinUtils.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeGenericSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeInitializeConfigs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeLanguageInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseLibraryArchitecture.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystem.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInitialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCompilerCommon.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCXXSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckFunctionExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckIncludeFile.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckLibraryExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CompilerId\VS-10.vcxproj.in;D:\Programs\CMake\share\cmake-3.30\Modules\ExternalProject\shared_internal_commands.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent\CMakeLists.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\FindBLAS.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindDoxygen.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindGit.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindOpenMP.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageHandleStandardArgs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageMessage.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindThreads.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\GNUInstallDirs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CheckSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\FeatureTesting.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Determine-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Initialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Programming/C++/nasoq/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq -BD:/Programming/C++/nasoq/build --check-stamp-file D:/Programming/C++/nasoq/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCXXCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeRCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeSystem.cmake;D:\Programming\C++\nasoq\cmake\FindMETIS.cmake;D:\Programming\C++\nasoq\cmake\third_party\clapack.cmake;D:\Programming\C++\nasoq\cmake\third_party\eigen.cmake;D:\Programming\C++\nasoq\cmake\third_party\metis.cmake;D:\Programming\C++\nasoq\cmake\third_party\openblas.cmake;D:\Programming\C++\nasoq\cmake\third_party\sanitizers.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompilerABI.c;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompilerABI.cpp;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCommonLanguageInclude.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCompilerIdDetection.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerABI.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerSupport.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeFindBinUtils.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeGenericSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeInitializeConfigs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeLanguageInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseLibraryArchitecture.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystem.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInitialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCompilerCommon.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCXXSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckFunctionExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckIncludeFile.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckLibraryExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CompilerId\VS-10.vcxproj.in;D:\Programs\CMake\share\cmake-3.30\Modules\ExternalProject\shared_internal_commands.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent\CMakeLists.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\FindBLAS.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindDoxygen.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindGit.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindOpenMP.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageHandleStandardArgs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageMessage.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindThreads.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\GNUInstallDirs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CheckSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\FeatureTesting.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Determine-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Initialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Programming/C++/nasoq/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq -BD:/Programming/C++/nasoq/build --check-stamp-file D:/Programming/C++/nasoq/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCXXCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeRCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeSystem.cmake;D:\Programming\C++\nasoq\cmake\FindMETIS.cmake;D:\Programming\C++\nasoq\cmake\third_party\clapack.cmake;D:\Programming\C++\nasoq\cmake\third_party\eigen.cmake;D:\Programming\C++\nasoq\cmake\third_party\metis.cmake;D:\Programming\C++\nasoq\cmake\third_party\openblas.cmake;D:\Programming\C++\nasoq\cmake\third_party\sanitizers.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompilerABI.c;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompilerABI.cpp;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCommonLanguageInclude.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCompilerIdDetection.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerABI.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerSupport.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeFindBinUtils.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeGenericSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeInitializeConfigs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeLanguageInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseLibraryArchitecture.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystem.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInitialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCompilerCommon.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCXXSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckFunctionExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckIncludeFile.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckLibraryExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CompilerId\VS-10.vcxproj.in;D:\Programs\CMake\share\cmake-3.30\Modules\ExternalProject\shared_internal_commands.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent\CMakeLists.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\FindBLAS.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindDoxygen.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindGit.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindOpenMP.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageHandleStandardArgs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageMessage.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindThreads.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\GNUInstallDirs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CheckSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\FeatureTesting.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Determine-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Initialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Programming/C++/nasoq/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq -BD:/Programming/C++/nasoq/build --check-stamp-file D:/Programming/C++/nasoq/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeCXXCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeRCCompiler.cmake;D:\Programming\C++\nasoq\build\CMakeFiles\3.30.1\CMakeSystem.cmake;D:\Programming\C++\nasoq\cmake\FindMETIS.cmake;D:\Programming\C++\nasoq\cmake\third_party\clapack.cmake;D:\Programming\C++\nasoq\cmake\third_party\eigen.cmake;D:\Programming\C++\nasoq\cmake\third_party\metis.cmake;D:\Programming\C++\nasoq\cmake\third_party\openblas.cmake;D:\Programming\C++\nasoq\cmake\third_party\sanitizers.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCCompilerABI.c;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXCompilerABI.cpp;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCXXInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCommonLanguageInclude.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeCompilerIdDetection.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerABI.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineCompilerSupport.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeDetermineSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeFindBinUtils.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeGenericSystem.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeInitializeConfigs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeLanguageInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitIncludeInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeParseLibraryArchitecture.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCCompiler.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeRCInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystem.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInformation.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeSystemSpecificInitialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCXXCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestCompilerCommon.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CMakeTestRCCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckCXXSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckFunctionExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckIncludeFile.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CheckLibraryExists.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ADSP-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMCC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\ARMClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\AppleClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Borland-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Bruce-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Clang-DetermineCompilerInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Compaq-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Cray-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\CrayClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Embarcadero-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Fujitsu-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\FujitsuClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GHS-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\GNU-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\HP-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IAR-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-C-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMCPP-CXX-DetermineVersionInternal.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IBMClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Intel-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\IntelLLVM-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\LCC-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVHPC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\NVIDIA-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OpenWatcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\OrangeC-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PGI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\PathScale-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SCO-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SDCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\SunPro-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TI-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TIClang-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Tasking-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\TinyCC-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\VisualAge-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\Watcom-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XL-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\XLClang-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-C-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Compiler\zOS-CXX-DetermineCompiler.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\CompilerId\VS-10.vcxproj.in;D:\Programs\CMake\share\cmake-3.30\Modules\ExternalProject\shared_internal_commands.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FetchContent\CMakeLists.cmake.in;D:\Programs\CMake\share\cmake-3.30\Modules\FindBLAS.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindDoxygen.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindGit.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindOpenMP.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageHandleStandardArgs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindPackageMessage.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\FindThreads.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\GNUInstallDirs.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CMakeDetermineLinkerId.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\CheckSourceCompiles.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Internal\FeatureTesting.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Determine-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-Initialize.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-C.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows-MSVC.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\Windows.cmake;D:\Programs\CMake\share\cmake-3.30\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Programming\C++\nasoq\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\GKlib.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_arch.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_defs.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_externs.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_getopt.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_macros.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mkblas.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mkmemory.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mkpqueue.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mkpqueue2.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mkrandom.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mksort.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_mkutils.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_proto.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_struct.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gk_types.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\gkregex.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\ms_inttypes.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\ms_stat.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\ms_stdint.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\defs.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\gklib_defs.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\gklib_rename.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\macros.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\metislib.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\proto.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\rename.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\stdheaders.h" />
+    <ClInclude Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\struct.h" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\b64.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\blas.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\csr.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\error.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\evaluate.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\fkvkselect.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\fs.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\getopt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\graph.c">
+      <ObjectFileName>$(IntDir)/_deps/metis-src/GKlib/graph.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\htable.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\io.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\itemsets.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\mcore.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\memory.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\omp.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\pdb.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\pqueue.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\random.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\rw.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\seq.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\sort.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\string.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\timers.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\tokenizer.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\GKlib\util.c">
+      <ObjectFileName>$(IntDir)/_deps/metis-src/GKlib/util.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\auxapi.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\balance.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\bucketsort.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\checkgraph.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\coarsen.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\compress.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\contig.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\debug.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\fm.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\fortran.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\frename.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\gklib.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\graph.c">
+      <ObjectFileName>$(IntDir)/_deps/metis-src/libmetis/graph.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\initpart.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\kmetis.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\kwayfm.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\kwayrefine.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\mcutil.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\mesh.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\meshpart.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\minconn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\mincover.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\mmd.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\ometis.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\options.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\parmetis.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\pmetis.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\refine.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\separator.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\sfm.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\srefine.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\stat.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\timing.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\util.c">
+      <ObjectFileName>$(IntDir)/_deps/metis-src/libmetis/util.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\metis-src\libmetis\wspace.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Programming\C++\nasoq\build\ZERO_CHECK.vcxproj">
+      <Project>{16A3510C-8674-377D-AC65-FE2F2C0AB138}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\CMakeFiles\79e9d6ec4dda2af26a1a45f107ea849b\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{94F5068E-DB11-342E-A2DF-D1101FE93DF2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/metis-populate"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/cbe3b9e936cbefc377d8c568067c1854/metis-populate.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/efad1e5a64a54b6a9ca0f4c72a3691bb/metis-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-build.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-download.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-install.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-test.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/26a065dd08580f7406ebe91e5876108c/metis-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"metis-populate"
+		],
+		"name" : "metis-populate"
+	}
+}

@@ -1,0 +1,3 @@
+D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/metis-populate.dir
+D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/ALL_BUILD.dir
+D:/Programming/C++/nasoq/build/_deps/metis-subbuild/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\METIS-SUBBUILD\CMAKEFILES\CBE3B9E936CBEFC377D8C568067C1854\GENERATE.STAMP.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/metis-subbuild -BD:/Programming/C++/nasoq/build/_deps/metis-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Programming/C++/nasoq/build/_deps/metis-subbuild/metis-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

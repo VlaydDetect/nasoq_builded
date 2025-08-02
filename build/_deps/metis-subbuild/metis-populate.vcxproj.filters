@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\26a065dd08580f7406ebe91e5876108c\metis-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\efad1e5a64a54b6a9ca0f4c72a3691bb\metis-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\cbe3b9e936cbefc377d8c568067c1854\metis-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Programming\C++\nasoq\build\_deps\metis-subbuild\CMakeFiles\metis-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3D101F56-01A5-3822-AAC2-2A22CC27F7AE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

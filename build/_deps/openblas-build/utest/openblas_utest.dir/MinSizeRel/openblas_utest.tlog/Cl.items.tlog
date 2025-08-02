@@ -1,0 +1,9 @@
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\utest_main.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\utest_main.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_min.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_min.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_amax.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_amax.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_ismin.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_ismin.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_rotmg.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_rotmg.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_rot.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_rot.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_axpy.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_axpy.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_dsdot.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_dsdot.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\utest\test_swap.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\utest\openblas_utest.dir\MinSizeRel\test_swap.obj

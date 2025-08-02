@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=D:/Programs/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/clapack-populate-prefix/src/clapack-populate-stamp/download-clapack-populate.cmake;COMMAND;D:/Programs/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/clapack-populate-prefix/src/clapack-populate-stamp/verify-clapack-populate.cmake;COMMAND;D:/Programs/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/clapack-populate-prefix/src/clapack-populate-stamp/extract-clapack-populate.cmake
+source_dir=D:/Programming/C++/nasoq/build/_deps/clapack-src
+work_dir=D:/Programming/C++/nasoq/build/_deps
+url(s)=https://www.netlib.org/clapack/clapack-3.2.1-CMAKE.tgz
+hash=
+      no_extract=
+

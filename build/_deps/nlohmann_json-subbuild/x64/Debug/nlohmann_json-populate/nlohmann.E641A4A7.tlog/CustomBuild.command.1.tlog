@@ -1,0 +1,152 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-MKDIR.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -Dcfgdir=/Debug -P D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/tmp/nlohmann_json-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-DOWNLOAD.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/download-nlohmann_json-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/verify-nlohmann_json-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/extract-nlohmann_json-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-UPDATE.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-PATCH.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-CONFIGURE.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\nlohmann_json-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-BUILD.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\nlohmann_json-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-INSTALL.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\nlohmann_json-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\FB50920A8EDDEE5833F2A81C1E2F8C94\NLOHMANN_JSON-POPULATE-TEST.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\nlohmann_json-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\E3BBB0F98F2387F3344DC7ACF30F9F60\NLOHMANN_JSON-POPULATE-COMPLETE.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -E make_directory D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/Debug/nlohmann_json-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/Debug/nlohmann_json-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKEFILES\5F8FCD4F7CF26BAC169EB7FA8660D900\NLOHMANN_JSON-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\NLOHMANN_JSON-SUBBUILD\CMAKELISTS.TXT
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild -BD:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild --check-stamp-file D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

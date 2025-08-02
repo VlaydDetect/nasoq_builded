@@ -1,0 +1,10 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\OPENBLAS-BUILD\CMAKEFILES\B3166B3B88A6FAE4BFB80C50AA76F87D\GENERATE.STAMP.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/openblas-src -BD:/Programming/C++/nasoq/build/_deps/openblas-build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Programming/C++/nasoq/build/_deps/openblas-build/OpenBLAS.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

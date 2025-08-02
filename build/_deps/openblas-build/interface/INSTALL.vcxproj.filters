@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\CMakeFiles\b377702fffca94ed0726886106bd7ea2\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A039DEFA-F2DC-386B-867B-A864E098F2F4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,150 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-MKDIR.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -Dcfgdir=/Debug -P D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/tmp/catch2-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-DOWNLOAD.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/tmp/catch2-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-UPDATE.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\catch2-src
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/tmp/catch2-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-PATCH.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-CONFIGURE.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\catch2-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-BUILD.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\catch2-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-INSTALL.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\catch2-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\C8741CE4CF0CB41D56926B81E3F15A0C\CATCH2-POPULATE-TEST.RULE
+setlocal
+cd D:\Programming\C++\nasoq\build\_deps\catch2-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\E87CE108F10EFBE78DB18BA4977ADE2B\CATCH2-POPULATE-COMPLETE.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -E make_directory D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/CMakeFiles/Debug/catch2-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+D:\Programs\CMake\bin\cmake.exe -E touch D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/catch2-populate-prefix/src/catch2-populate-stamp/Debug/catch2-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\FE6C926BDE50D917DFAF1E5D97A2FE27\CATCH2-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKELISTS.TXT
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/catch2-subbuild -BD:/Programming/C++/nasoq/build/_deps/catch2-subbuild --check-stamp-file D:/Programming/C++/nasoq/build/_deps/catch2-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

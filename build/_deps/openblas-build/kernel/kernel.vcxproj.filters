@@ -1,0 +1,421 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\lsame.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\scabs1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dcabs1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\damax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\damin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dmax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dmin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idamax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idamin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idmax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idmin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dasum_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\daxpy_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dcopy_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dnrm2_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\drot_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dscal_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dswap_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\daxpby_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsum_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\ddot_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsdot_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sdsdot_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\samax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\samin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sasum_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\smax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\smin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\ismin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\ismax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\isamax_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\isamin_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sscal_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\scopy_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sswap_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\saxpy_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\snrm2_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sdot_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\srot_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymv_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymv_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dger_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemv_n.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemv_t.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_direct.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_direct_performant.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_kernel.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_kernel.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_oncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_otcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_beta.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_oncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_otcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_beta.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_RN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_LN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_RT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_LT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_outcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_iutcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_oltcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_iltcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iunucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iunncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ounucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ounncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ilnucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ilnncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_olnucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_olnncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iutucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iutncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_outucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_outncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iltucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iltncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_oltucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_oltncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iunucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iunncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ounucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ounncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ilnucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ilnncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_olnucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_olnncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iutucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iutncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_outucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_outncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iltucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iltncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_oltucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_oltncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_LN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_LT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_RN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_RT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_matrix_permit.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_nn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_nt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_tn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_tt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_nn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_nt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_tn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_tt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_cn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_rn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_ct.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_rt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_cn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_rn.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_ct.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_rt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgeadd_k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_LN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_LT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_RN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_RT.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iunucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iunncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ounucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ounncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ilnucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ilnncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_olnucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_olnncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iutucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iutncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_outucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_outncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iltucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iltncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_oltucopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_oltncopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-src\kernel\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2C5F2F88-5085-3B3C-8188-04DC3C691108}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

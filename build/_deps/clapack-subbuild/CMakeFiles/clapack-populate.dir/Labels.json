@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/clapack-populate"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/1943dbeb1f440a81f7d41baa2cd88659/clapack-populate.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/90666ccd5ace5a14c6bae83359973e32/clapack-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-build.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-download.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-install.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-test.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/clapack-subbuild/CMakeFiles/51dbebc7b96f949e6de668d1b45d1c2b/clapack-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"clapack-populate"
+		],
+		"name" : "clapack-populate"
+	}
+}

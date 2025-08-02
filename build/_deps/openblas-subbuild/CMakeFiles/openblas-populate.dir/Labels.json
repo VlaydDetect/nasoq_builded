@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/openblas-populate"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/c566aa53bdedef6b5ee6980330f4f2e4/openblas-populate.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/826e0e2a08abc17d2535fd7da5d0ccbf/openblas-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-build.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-download.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-install.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-test.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/openblas-subbuild/CMakeFiles/a66f4024b5ac18fbcd5144783190f0dd/openblas-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"openblas-populate"
+		],
+		"name" : "openblas-populate"
+	}
+}

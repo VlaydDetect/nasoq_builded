@@ -1,0 +1,10 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\EIGEN-SUBBUILD\CMAKEFILES\2F817DAE357190131A715C877757B1DE\GENERATE.STAMP.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/eigen-subbuild -BD:/Programming/C++/nasoq/build/_deps/eigen-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Programming/C++/nasoq/build/_deps/eigen-subbuild/eigen-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

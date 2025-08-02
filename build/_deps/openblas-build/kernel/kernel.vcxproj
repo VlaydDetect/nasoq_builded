@@ -1,0 +1,431 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{5012021A-7075-3B86-928C-56C96FBC8FD0}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>kernel</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">kernel.dir\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">kernel.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">kernel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">kernel.dir\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">kernel.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">kernel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">kernel.dir\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">kernel.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">kernel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">kernel.dir\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">kernel.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">kernel</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION="0.3.18";BUILD_DOUBLE;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION=\"0.3.18\";BUILD_DOUBLE;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION="0.3.18";BUILD_DOUBLE;NDEBUG;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION=\"0.3.18\";BUILD_DOUBLE;NDEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION="0.3.18";BUILD_DOUBLE;NDEBUG;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION=\"0.3.18\";BUILD_DOUBLE;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION="0.3.18";BUILD_DOUBLE;NDEBUG;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;USE_LOCKING;SMALL_MATRIX_OPT;NO_LAPACK;NO_LAPACKE;NO_AVX512;MAX_CPU_NUMBER=12;MAX_PARALLEL_NUMBER=1;NO_AFFINITY;VERSION=\"0.3.18\";BUILD_DOUBLE;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Programming\C++\nasoq\build\_deps\openblas-src;D:\Programming\C++\nasoq\build\_deps\openblas-build;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-src\kernel\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Programming/C++/nasoq/build/_deps/openblas-src/kernel/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/openblas-src -BD:/Programming/C++/nasoq/build/_deps/openblas-build --check-stamp-file D:/Programming/C++/nasoq/build/_deps/openblas-build/kernel/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-src\cmake\kernel.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Programming/C++/nasoq/build/_deps/openblas-src/kernel/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/openblas-src -BD:/Programming/C++/nasoq/build/_deps/openblas-build --check-stamp-file D:/Programming/C++/nasoq/build/_deps/openblas-build/kernel/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-src\cmake\kernel.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Programming/C++/nasoq/build/_deps/openblas-src/kernel/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/openblas-src -BD:/Programming/C++/nasoq/build/_deps/openblas-build --check-stamp-file D:/Programming/C++/nasoq/build/_deps/openblas-build/kernel/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-src\cmake\kernel.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Programming/C++/nasoq/build/_deps/openblas-src/kernel/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/openblas-src -BD:/Programming/C++/nasoq/build/_deps/openblas-build --check-stamp-file D:/Programming/C++/nasoq/build/_deps/openblas-build/kernel/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-src\cmake\kernel.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\lsame.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\scabs1.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dcabs1.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\damax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\damin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dmax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dmin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idamax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idamin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idmax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\idmin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dasum_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\daxpy_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dcopy_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dnrm2_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\drot_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dscal_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dswap_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\daxpby_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsum_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\ddot_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsdot_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sdsdot_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\samax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\samin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sasum_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\smax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\smin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\ismin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\ismax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\isamax_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\isamin_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sscal_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\scopy_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sswap_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\saxpy_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\snrm2_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sdot_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\srot_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymv_U.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymv_L.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dger_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemv_n.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemv_t.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_direct.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_direct_performant.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_kernel.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_kernel.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_oncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_otcopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\sgemm_beta.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_oncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_otcopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_beta.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_RN.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_LN.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_RT.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_kernel_LT.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_outcopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_iutcopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_oltcopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dsymm_iltcopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iunucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iunncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ounucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ounncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ilnucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_ilnncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_olnucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_olnncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iutucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iutncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_outucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_outncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iltucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_iltncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_oltucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrmm_oltncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iunucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iunncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ounucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ounncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ilnucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_ilnncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_olnucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_olnncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iutucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iutncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_outucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_outncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iltucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_iltncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_oltucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_oltncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_LN.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_LT.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_RN.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dtrsm_kernel_RT.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_matrix_permit.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_nn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_nt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_tn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_tt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_nn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_nt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_tn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgemm_small_kernel_b0_tt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_cn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_rn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_ct.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\domatcopy_k_rt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_cn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_rn.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_ct.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dimatcopy_k_rt.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\dgeadd_k.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_LN.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_LT.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_RN.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_kernel_RT.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iunucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iunncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ounucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ounncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ilnucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_ilnncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_olnucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_olnncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iutucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iutncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_outucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_outncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iltucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_iltncopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_oltucopy.c" />
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\kernel\CMakeFiles\strsm_oltncopy.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\ZERO_CHECK.vcxproj">
+      <Project>{A4590C1B-1D72-3E5D-9041-CA480C63A0C7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

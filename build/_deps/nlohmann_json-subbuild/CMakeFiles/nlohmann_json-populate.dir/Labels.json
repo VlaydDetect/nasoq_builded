@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/nlohmann_json-populate"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/5f8fcd4f7cf26bac169eb7fa8660d900/nlohmann_json-populate.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/e3bbb0f98f2387f3344dc7acf30f9f60/nlohmann_json-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-build.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-download.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-install.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-test.rule"
+		},
+		{
+			"file" : "D:/Programming/C++/nasoq/build/_deps/nlohmann_json-subbuild/CMakeFiles/fb50920a8eddee5833f2a81c1e2f8c94/nlohmann_json-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"nlohmann_json-populate"
+		],
+		"name" : "nlohmann_json-populate"
+	}
+}

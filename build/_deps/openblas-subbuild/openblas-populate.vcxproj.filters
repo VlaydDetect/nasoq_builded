@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\a66f4024b5ac18fbcd5144783190f0dd\openblas-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\826e0e2a08abc17d2535fd7da5d0ccbf\openblas-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\c566aa53bdedef6b5ee6980330f4f2e4\openblas-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Programming\C++\nasoq\build\_deps\openblas-subbuild\CMakeFiles\openblas-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7078398E-A3AE-3E48-91FF-968B3A4A99C3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

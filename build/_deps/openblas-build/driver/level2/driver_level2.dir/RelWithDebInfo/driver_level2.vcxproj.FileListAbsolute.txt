@@ -1,0 +1,1 @@
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\driver_level2.dir\RelWithDebInfo\driver_level2.lib

@@ -1,0 +1,307 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dnrm2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\drotm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\drotmg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\drot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dasum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\daxpy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dswap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dscal.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\ddot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\drotg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\daxpby.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dgemv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dger.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtrsv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtrmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsymv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsyr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsyr2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dgbmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsbmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dspmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dspr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dspr2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtbsv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtbmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtpsv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtpmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dgemm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsymm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtrsm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsyrk.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsyr2k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\domatcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dimatcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dgeadd.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\xerbla.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\sdsdot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dsdot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dtrmm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dmax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\damax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\damin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\dmin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\idmax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\idamax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\idamin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\idmin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dnrm2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_drotm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_drotmg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_drot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dasum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_daxpy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dswap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dscal.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_ddot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_drotg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_daxpby.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dgemv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dger.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtrsv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtrmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsymv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsyr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsyr2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dgbmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsbmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dspmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dspr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dspr2.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtbsv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtbmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtpsv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtpmv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dgemm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsymm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtrsm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsyrk.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsyr2k.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_domatcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dimatcopy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dgeadd.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_xerbla.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_sdsdot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dsdot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dtrmm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dmax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_damax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_damin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_dmin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_idmax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_idamax.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_idamin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\interface\CMakeFiles\cblas_idmin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-src\interface\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2C5F2F88-5085-3B3C-8188-04DC3C691108}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

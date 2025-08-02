@@ -1,0 +1,10 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\_DEPS\OPENBLAS-SRC\KERNEL\CMAKELISTS.TXT
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq/build/_deps/openblas-src -BD:/Programming/C++/nasoq/build/_deps/openblas-build --check-stamp-file D:/Programming/C++/nasoq/build/_deps/openblas-build/kernel/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

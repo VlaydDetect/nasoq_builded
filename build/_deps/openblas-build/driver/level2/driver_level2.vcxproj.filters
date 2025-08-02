@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dsbmv_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dspmv_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dspr_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dspr2_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dsyr_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dsyr2_U.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dsbmv_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dspmv_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dspr_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dspr2_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dsyr_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dsyr2_L.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dgbmv_n.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dgbmv_t.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_NUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_NUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_TLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_TLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_NUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_NUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_TLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_TLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_NUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_NUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_TLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_TLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_NUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_NUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_TLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_TLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_NUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_NUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_TLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_TLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_NUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_NUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_TLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_TLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_NLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_NLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_TUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrmv_TUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_NLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_NLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_TUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbmv_TUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_NLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_NLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_TUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtbsv_TUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_NLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_NLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_TUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpmv_TUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_NLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_NLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_TUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtpsv_TUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_NLN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_NLU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_TUN.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level2\CMakeFiles\dtrsv_TUU.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\level2\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2C5F2F88-5085-3B3C-8188-04DC3C691108}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

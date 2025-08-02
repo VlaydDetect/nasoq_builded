@@ -1,0 +1,1 @@
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\level3\driver_level3.dir\MinSizeRel\driver_level3.lib

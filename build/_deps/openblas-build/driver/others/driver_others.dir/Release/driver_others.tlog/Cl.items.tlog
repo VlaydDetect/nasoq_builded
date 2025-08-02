@@ -1,0 +1,12 @@
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\CMakeFiles\c_abs.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\c_abs.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\CMakeFiles\z_abs.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\z_abs.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\CMakeFiles\openblas_get_config.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_get_config.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\CMakeFiles\openblas_get_parallel.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_get_parallel.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\memory.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\memory.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\xerbla.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\xerbla.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\openblas_set_num_threads.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_set_num_threads.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\openblas_error_handle.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_error_handle.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\openblas_env.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_env.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\openblas_get_num_procs.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_get_num_procs.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\openblas_get_num_threads.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\openblas_get_num_threads.obj
+D:\Programming\C++\nasoq\build\_deps\openblas-src\driver\others\parameter.c;D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Release\parameter.obj

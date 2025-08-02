@@ -1,0 +1,1 @@
+D:\Programming\C++\nasoq\build\_deps\openblas-build\driver\others\driver_others.dir\Debug\driver_others.lib

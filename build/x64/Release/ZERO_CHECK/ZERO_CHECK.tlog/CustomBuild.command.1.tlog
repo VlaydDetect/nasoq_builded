@@ -1,0 +1,10 @@
+^D:\PROGRAMMING\C++\NASOQ\BUILD\CMAKEFILES\0DDFF5725B13E552B6FE3C1BA452BD6A\GENERATE.STAMP.RULE
+setlocal
+D:\Programs\CMake\bin\cmake.exe -SD:/Programming/C++/nasoq -BD:/Programming/C++/nasoq/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Programming/C++/nasoq/build/nasoq.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
